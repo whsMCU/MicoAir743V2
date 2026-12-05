@@ -28,11 +28,13 @@
 
 #define USE_ACC
 #define USE_GYRO
+#define USE_MAG
 #define USE_ACCGYRO_BMI270
 #define USE_BARO
 #define USE_BARO_DPS310
 #define USE_SDCARD
 #define USE_MAX7456
+#define USE_MAG_QMC5883L
 
 #define BEEPER_PIN PD15
 #define MOTOR1_PIN PE14
